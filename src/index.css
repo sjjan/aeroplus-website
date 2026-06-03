@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* AeroPlus design system. All colors are defined here as HSL. */
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 215 25% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 20%;
+
+    /* Flight Blue - primary brand color */
+    --primary: 214 90% 52%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Sky Blue - secondary */
+    --secondary: 200 100% 85%;
+    --secondary-foreground: 215 25% 20%;
+
+    /* Deep Horizon - muted blue */
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 20% 50%;
+
+    /* Night Sky - dark navy accent (used by the footer) */
+    --accent: 220 45% 15%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 25% 88%;
+    --input: 214 25% 88%;
+    --ring: 214 90% 52%;
+
+    --radius: 0.5rem;
+
+    /* Soft sky tint used for decorative blurs */
+    --sky: 200 100% 85%;
+  }
+
+  .dark {
+    --background: 220 45% 8%;
+    --foreground: 210 40% 98%;
+
+    --card: 220 40% 12%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 220 40% 12%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 214 90% 52%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 35% 18%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 220 35% 18%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 214 90% 52%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 35% 18%;
+    --input: 220 35% 18%;
+    --ring: 214 90% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
